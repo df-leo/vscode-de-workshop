@@ -1,6 +1,7 @@
 # Your Pagila login lives in .env, never in Git
 .env
-.vscode/settings.json
+.vscode/
+.idea/
 # Files Python, Jupyter and pytest make
 __pycache__/
 .ipynb_checkpoints/
